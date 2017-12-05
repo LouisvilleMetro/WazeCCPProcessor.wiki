@@ -11,9 +11,9 @@ Cities interested in providing some AWS coding support
 * Boston
 * Philly
 * Pittsburgh
+* NYC
 
 Cities in process of investigating their Waze CCP agreement
-* NYC
 * Chicago
 * San Francisco
 
