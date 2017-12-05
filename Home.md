@@ -5,3 +5,21 @@ This is the place to coordinate our efforts into finishing this project: process
 Currently we have the end-to-end architecture recommendation defined, and have the data being saved to an S3 bucket.  Next we need to add to the Cloud Formation YAML and 1) setup a Lambda to process the JSON files into a RDS, and 2) provide tools to access the data and do analysis.
 
 Use this space to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks.  
+
+Cities interested in providing some AWS coding support
+* Louisville
+* Boston
+* Philly
+* Pittsburgh
+
+Cities in process of investigating their Waze CCP agreement
+* NYC
+* Chicago
+* San Francisco
+
+Cities expressing interest in deploying the final product, or the project in general
+* Anchorage, AK
+* Los Angeles
+* Kansas City, MO
+* Seattle
+* South Bend, IN
