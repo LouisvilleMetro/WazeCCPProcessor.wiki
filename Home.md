@@ -18,8 +18,8 @@ Cities in process of investigating their Waze CCP agreement
 * San Francisco
 
 Cities expressing interest in deploying the final product, or the project in general
-* Anchorage, AK
-* Los Angeles
+* Anchorage, AK (forked and deployed by CfA brigade)
+* Los Angeles (forked and working on deploying)
 * Kansas City, MO
 * Seattle
 * South Bend, IN
