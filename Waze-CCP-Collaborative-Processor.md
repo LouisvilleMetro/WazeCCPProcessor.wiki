@@ -1,5 +1,3 @@
-Welcome to the WazeCCPProcessor wiki!
-
 This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into AWS using Cloud Formation.  
 
 Currently we have the end-to-end architecture recommendation defined, and have the data being saved to an S3 bucket.  Next we need to add to the Cloud Formation YAML and 1) setup a Lambda to process the JSON files into a RDS, and 2) provide tools to access the data and do analysis.
