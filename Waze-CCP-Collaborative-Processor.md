@@ -5,19 +5,21 @@ Currently we have the end-to-end architecture recommendation defined, and have t
 Use this space to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks.  
 
 Cities interested in providing some AWS coding support
-* Louisville
-* Boston
-* Philly
-* Pittsburgh
-* NYC
+* Louisville, KY
+* Boston, MA
+* Philly, PA
+* Pittsburgh, PA
+* NYC, MY
 
-Cities in process of investigating their Waze CCP agreement
-* Chicago
-* San Francisco
+Cities interested and in process of investigating their Waze CCP agreement
+* Chicago,IL
+* San Francisco, CA
+* Denver, CO
 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade)
-* Los Angeles (forked and working on deploying)
+* Los Angeles, CA (forked and working on deploying)
 * Kansas City, MO
-* Seattle
+* Seattle, WA
 * South Bend, IN
+* Nashville, TN
