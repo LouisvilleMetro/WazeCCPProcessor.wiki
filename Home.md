@@ -5,3 +5,5 @@ Currently we have the end-to-end architecture recommendation defined, and have t
 [See estimated costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
 
 Use this space to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks.  
+
+[See collaborating cities!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
