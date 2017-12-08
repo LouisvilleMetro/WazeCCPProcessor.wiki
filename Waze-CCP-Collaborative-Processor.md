@@ -24,3 +24,4 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Seattle, WA
 * South Bend, IN
 * Nashville, TN
+* Bloomington, IN
