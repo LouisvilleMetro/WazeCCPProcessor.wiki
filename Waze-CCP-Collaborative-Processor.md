@@ -1,5 +1,18 @@
 [See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
+These are the kinds of skills we need to finish the project in Amazon AWS:
+
+* Cloud Formation (most important)
+* Lambda
+* SNS Notifications
+* Cloudwatch
+* RDS (Aurora) 
+* DynamoDB
+* Redshift
+* QuickSight
+
+Terraform.io and Microsoft Azure are also options.
+
 Cities interested in providing some AWS coding support
 * Louisville, KY
 * Boston, MA
