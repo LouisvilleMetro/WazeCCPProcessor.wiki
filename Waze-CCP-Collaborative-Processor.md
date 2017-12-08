@@ -21,3 +21,4 @@ Cities expressing interest in deploying the final product, or the project in gen
 * South Bend, IN
 * Nashville, TN
 * Bloomington, IN
+* Syracuse, NY
