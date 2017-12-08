@@ -12,7 +12,7 @@ Use this space to organized and provide ideas, and then the Projects area to fle
 
 Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. An organizational call will happen soon.
 
-Once we have a talent pool, we will use Slack to organize, Git Projects and Issues to assign tasks, and people can do code branches then merge back updates.  We will use our architectural diagrams to build tasks in Git Projects and assign to resources:
+Once we have a talent pool, we will use Slack to organize, Git Projects and Issues to assign tasks, and people can do code branches then merge back updates.  We will use our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) to build tasks in Git Projects and assign to resources:
 
 1. Lambdas to data lake
 1. Data lake setup
