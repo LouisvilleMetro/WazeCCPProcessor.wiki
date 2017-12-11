@@ -18,6 +18,7 @@ Terraform.io and Microsoft Azure are also options.
 
 Cities interested in providing some AWS coding support
 * Louisville, KY
+* Denver, CO (code collaborator)
 * Boston, MA
 * Philly, PA
 * Pittsburgh, PA
@@ -26,7 +27,6 @@ Cities interested in providing some AWS coding support
 Cities interested and in process of investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL
 * San Francisco, CA
-* Denver, CO
 * Sacramento, CA
 
 Cities expressing interest in deploying the final product, or the project in general
