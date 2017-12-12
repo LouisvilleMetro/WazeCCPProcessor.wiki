@@ -41,6 +41,7 @@ Cities expressing interest in deploying the final product, or the project in gen
 
 ### Other Collaborators
 
-* Waze - We are talking with Waze about supporting this project
-* USDOT - We are talking with USDOT about collaborating
+* Waze - We are talking with Waze about supporting this project.
+* USDOT - We are talking with USDOT about collaborating.
 * 18F and USDS - We would like to connect with them if they can get CCP access.
+* Amazon - We will be reaching out to our Amazon contact for support too.
