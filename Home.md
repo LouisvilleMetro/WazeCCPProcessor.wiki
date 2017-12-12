@@ -14,11 +14,12 @@ Louisville is organizing willing participants by email and a new Slack channel. 
 
 Once we have a talent pool, we will use Slack to organize, Git Projects and Issues to assign tasks, and people can do code branches then merge back updates.  We will use our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) to build tasks in Git Projects and assign to resources:
 
-1. Lambdas to data lake
-1. Data lake setup
-1. Lambdas to warehouse
-1. Warehouse setup
-1. QuickSight and Visualizations
+1. Store Waze data (complete)
+1. Lambdas for Data Processor
+1. Alarm and notification system
+1. Data Store setup, likely Aurora PostgreSQL
+1. QuickSight and Visualization/Analysis templates
+1. API Access
 
 ## Goal
 
