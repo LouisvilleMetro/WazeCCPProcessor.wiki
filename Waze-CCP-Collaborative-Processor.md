@@ -39,7 +39,7 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Bloomington, IN
 * Syracuse, NY
 
-Other Collaborators
+### Other Collaborators
 
 * Waze - We are talking with Waze about supporting this project
 * USDOT - We are talking with USDOT about collaborating
