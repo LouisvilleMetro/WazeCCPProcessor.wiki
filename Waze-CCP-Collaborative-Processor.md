@@ -14,7 +14,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 
 Terraform.io will also be used and Microsoft Azure and Google Cloud will be supported.
 
-### 17 City Collaborators
+### 18 City Collaborators
 
 Cities interested in providing some AWS coding support
 * Louisville, KY (main organizer, let by Chief Data Officer)
