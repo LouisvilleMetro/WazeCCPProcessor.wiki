@@ -10,7 +10,7 @@ Use this space to organized and provide ideas, and then the Projects area to fle
 
 ## Process
 
-Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. An organizational call will happen soon.
+Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. The first organizational tech call happened Dec 13 ([recap](https://docs.google.com/document/d/10DN3vtHU5eplNfO2r3IXsrtx45MCppT8ROtZ8-nea74/edit)).
 
 Once we have a talent pool, we will use Slack to organize, Git Projects and Issues to assign tasks, and people can do code branches then merge back updates.  We will use our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) to build tasks in Git Projects and assign to resources:
 
@@ -21,10 +21,12 @@ Once we have a talent pool, we will use Slack to organize, Git Projects and Issu
 1. QuickSight and Visualization/Analysis templates
 1. API Access
 
+See all the projects, cards, and issues organized in our [Git Project area](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects).
+
 ## Goal
 
-Louisville's Innovation Team will finish this project no matter what. We will continue to look for funding to pay our AWS consultant, and publish the results here.  
+Louisville's Innovation Team will finish this project no matter what. We will continue to look for funding to pay our tech consultant, and publish the results and code here.  
 
-But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively.  
+But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively.  Louisville is calling this 'Gov in the Open.'
 
 
