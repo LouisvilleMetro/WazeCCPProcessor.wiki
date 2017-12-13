@@ -28,6 +28,7 @@ Cities interested and in process of investigating their Waze CCP agreement, then
 * Chicago, IL
 * San Francisco, CA
 * Sacramento, CA (can involve IT department)
+* San Jose, CA
 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade)
