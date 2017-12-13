@@ -12,22 +12,22 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-Terraform.io and Microsoft Azure are also options.
+Terraform.io will also be used and Microsoft Azure and Google Cloud will be supported.
 
-### City Collaborators
+### 17 City Collaborators
 
 Cities interested in providing some AWS coding support
 * Louisville, KY (main organizer, let by Chief Data Officer)
-* Denver, CO (code collaborator) (deployed code to AWS)
-* Boston, MA
-* Philly, PA
-* Pittsburgh, PA
+* Denver, CO (AWS code help) (deployed code to AWS)
+* Boston, MA (AWS code help)
+* Philly, PA 
+* Pittsburgh, PA (Azure help, server)
 * NYC, NY
 
 Cities interested and in process of investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL
 * San Francisco, CA
-* Sacramento, CA
+* Sacramento, CA (can involve IT department)
 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade)
@@ -39,9 +39,13 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Bloomington, IN
 * Syracuse, NY
 
+We'd love to have US states and international cities on board too.
+
 ### Other Collaborators
 
 * Waze - We are talking with Waze about supporting this project.
 * USDOT - We are talking with USDOT about collaborating.
 * 18F and USDS - We would like to connect with them if they can get CCP access.
-* Amazon - We will be reaching out to our Amazon contact for support too.
+* Amazon - We will be reaching out to our Amazon contact for support.
+* Microsoft - We will be reaching out to Microsoft for support.
+* Google - We'd like to reach out to Google Cloud for support.
