@@ -22,13 +22,13 @@ Cities interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Philly, PA 
 * Pittsburgh, PA (Azure help, server)
-* NYC, NY
 
 Cities interested and in process of investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL
 * San Francisco, CA
 * Sacramento, CA (can involve IT department)
 * San Jose, CA
+* NYC, NY
 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade)
