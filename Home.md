@@ -12,13 +12,18 @@ Use this space to organized and provide ideas, and then the Projects area to fle
 
 Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. The first organizational tech call happened Dec 13 ([recap](https://docs.google.com/document/d/10DN3vtHU5eplNfO2r3IXsrtx45MCppT8ROtZ8-nea74/edit)).
 
-Once we have a talent pool, we will use Slack to organize, Git Projects and Issues to assign tasks, and people can do code branches then merge back updates.  We will use our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) to build tasks in Git Projects and assign to resources:
+We are organizing the city talent pool using Slack for general conversations, and Git Projects and Issues to assign tasks, where people can do code branches then merge back updates.  We started with our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) and built tasks in Git Projects and allow people to pick cards. General phases are:
 
+**Phase 1**
 1. Store Waze data (complete)
 1. Lambdas for Data Processor
 1. Alarm and notification system
 1. Data Store setup, likely Aurora PostgreSQL
+
+**Phase 2**
 1. QuickSight and Visualization/Analysis templates
+
+**Phase 3**
 1. API Access
 
 See all the projects, cards, and issues organized in our [Git Project area](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects).
