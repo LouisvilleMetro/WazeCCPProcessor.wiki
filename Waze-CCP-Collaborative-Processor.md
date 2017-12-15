@@ -24,11 +24,11 @@ Cities interested in providing some AWS coding support
 * Pittsburgh, PA (Azure help, server)
 
 Cities interested and in process of investigating their Waze CCP agreement, then possibly willing to help
-* Chicago, IL
-* San Francisco, CA
-* Sacramento, CA (can involve IT department)
-* San Jose, CA
-* NYC, NY
+* Chicago, IL (in legal)
+* San Francisco, CA (being reviewed by legal)
+* Sacramento, CA (looking at agreement. IT department may help with code effort.)
+* San Jose, CA (in legal for review)
+* NYC, NY (city and Port Authority have agreement. MTA does not.)
 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade)
