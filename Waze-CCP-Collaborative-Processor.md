@@ -7,7 +7,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Lambda
 * SNS Notifications
 * Cloudwatch
-* RDS (Serverless Aurora PostGRES) 
+* RDS (Serverless Aurora Postgres) 
 * DynamoDB
 * Redshift
 * QuickSight
