@@ -20,19 +20,19 @@ Cities interested in providing some AWS coding support
 * Louisville, KY (main organizer, let by Chief Data Officer)
 * Denver, CO (AWS code help) (deployed code to AWS)
 * Boston, MA (AWS code help)
-* Philly, PA 
 * Pittsburgh, PA (Azure help, server)
+* Philly, PA 
 
-Cities interested and in process of investigating their Waze CCP agreement, then possibly willing to help
+Cities interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
 * San Francisco, CA (being reviewed by legal)
 * Sacramento, CA (looking at agreement. IT department may help with code effort.)
 * San Jose, CA (in legal for review)
-* NYC, NY (city and Port Authority have agreement. MTA does not.)
 
 Cities expressing interest in deploying the final product, or the project in general
-* Anchorage, AK (forked and deployed by CfA brigade)
-* Los Angeles, CA (forked and working on deploying)
+* Anchorage, AK (forked and deployed by CfA brigade and collecting data)
+* Los Angeles, CA (forked and deployed and collecting data)
+* NYC, NY (city and Port Authority have agreement. MTA does not.)
 * Kansas City, MO
 * Seattle, WA
 * South Bend, IN
@@ -53,7 +53,7 @@ _Current_
 
 _Future_
 
-* 18F and USDS - We would like to connect with them, if they can get CCP access.
+* 18F, USDS, xD - We would like to connect with them.
 * Amazon - We will be reaching out to our Amazon contact for support.
 * Microsoft - We will be reaching out to Microsoft for support.
 * Google - We'd like to reach out to Google Cloud for support.
