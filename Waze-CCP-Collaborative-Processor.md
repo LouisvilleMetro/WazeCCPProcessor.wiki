@@ -17,7 +17,7 @@ Terraform.io will also be used and Microsoft Azure and Google Cloud will be supp
 ### 19 City Collaborators
 
 Cities interested in providing some AWS coding support
-* Louisville, KY (main organizer, let by Chief Data Officer)
+* Louisville, KY (main organizer, led by Chief Data Officer)
 * Denver, CO (AWS code help) (deployed code to AWS)
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
