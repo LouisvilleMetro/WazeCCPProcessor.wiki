@@ -1,0 +1,38 @@
+This project is part of a larger initiative called the "Open Government Partnership": _city governments pooling technical talent to collaborate on projects with reproducible, impactful results to save time and money._
+
+Many cities are participating, and the following teams and people have contributed their resources to this project.
+
+## Louisville
+
+Louisville originated the project idea, organized the participating cities, created the initial code to store Waze data, developed the infrastructure documentation, maintains the project plan and wiki, and manages the repository.
+
+**[Office of Civic Innovation](https://medium.com/louisville-metro-opi2)**, **OPI**, Mayor's Office
+
+* [Michael Schnuerle](https://twitter.com/LouDataOfficer) - Data Officer
+* [Ed Blayney](https://twitter.com/edblayney) - Innovation Project Manager
+
+**[Slingshot](http://yslingshot.com/)**
+
+* Jason Still - Cloud Counsultant
+
+## Denver
+
+City and County of Denver Smart City Team (Waze)
+
+The City and County of Denver is proud to participate as a collaborative technical partner in delivering Waze parser template for AWS, Azure and GCP part of our Denver Smart City program. (architecture and code contributor)
+ 
+**Major Contributors** (in alphabetical order)
+
+* Michael Beilman              -                Data Scientist, City and County of Denver
+* Kevin Coyne                  -                    VP of Advanced Research, West Inc.
+* Michael Finochio            -                 Denver Public Works Transportation & Mobility, Engineering Manager   
+* James (Jim) Lindauer        -             IOT Lead Architect (Enterprise Architecture), City and County of Denver
+* Matthew McAllister         -              ATCMTD Project Manager, City and County of Denver
+* Boominathan Shanmugam    -      Software Architect, West Inc.
+                                                                                                                                                                                               
+**Contributors** (in alphabetical order)
+
+* Paul Dreher                      -                 Denver Public Works Transportation & Mobility, Senior Engineer
+* Emily Silverman                 -              Technical Program Manager, City and County of Denver
+* Michael Wright                  -             Director of Enterprise Architecture, City and County of Denver
+ 
