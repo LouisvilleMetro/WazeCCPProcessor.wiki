@@ -14,13 +14,15 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-Terraform.io will also be used and Microsoft Azure and Google Cloud will be supported.
+Terraform.io is being used to support Microsoft Azure and Google Cloud.
 
 ### 19 City Collaborators
 
-Cities interested in providing some AWS coding support
+Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
-* Denver, CO (AWS code help) (deployed code to AWS)
+* Denver, CO (AWS code help) (deployed code to AWS) 
+
+Cities interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
