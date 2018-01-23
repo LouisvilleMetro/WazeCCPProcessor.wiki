@@ -17,7 +17,7 @@ Louisville originated the project idea, organized the participating cities, crea
 
 ## Denver
 
-City and County of Denver Smart City Team (Waze)
+**City and County of Denver Smart City Team** (Waze)
 
 The City and County of Denver is proud to participate as a collaborative technical partner in delivering Waze parser template for AWS, Azure and GCP part of our Denver Smart City program. (architecture and code contributor)
  
