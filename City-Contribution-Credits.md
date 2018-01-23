@@ -4,6 +4,8 @@ Many cities are participating, and the following teams and people have contribut
 
 ## Louisville
 
+_Code:_ https://github.com/LouisvilleMetro/WazeCCPProcessor
+
 Louisville originated the project idea, organized the participating cities, created the initial code to store Waze data, developed the infrastructure documentation, maintains the project plan and wiki, and manages the repository.
 
 **[Office of Civic Innovation](https://medium.com/louisville-metro-opi2)**, **OPI**, Mayor's Office
@@ -16,6 +18,8 @@ Louisville originated the project idea, organized the participating cities, crea
 * Jason Still - Cloud Consultant.  Code creation and architect.
 
 ## Denver
+
+_Code:_ https://github.com/CityofDenver/WazeCCPProcessorV1
 
 **City and County of Denver Smart City Team** (Waze)
 
