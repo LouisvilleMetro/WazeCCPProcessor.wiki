@@ -13,7 +13,7 @@ Louisville originated the project idea, organized the participating cities, crea
 
 **[Slingshot](http://yslingshot.com/)**
 
-* Jason Still - Cloud Consultant.  Code creation.
+* Jason Still - Cloud Consultant.  Code creation and architect.
 
 ## Denver
 
