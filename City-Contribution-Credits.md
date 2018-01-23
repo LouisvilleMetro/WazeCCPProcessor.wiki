@@ -8,12 +8,12 @@ Louisville originated the project idea, organized the participating cities, crea
 
 **[Office of Civic Innovation](https://medium.com/louisville-metro-opi2)**, **OPI**, Mayor's Office
 
-* [Michael Schnuerle](https://twitter.com/LouDataOfficer) - Data Officer
-* [Ed Blayney](https://twitter.com/edblayney) - Innovation Project Manager
+* [Michael Schnuerle](https://twitter.com/LouDataOfficer) - Data Officer. Project manager, organizer, coder, documentation.
+* [Ed Blayney](https://twitter.com/edblayney) - Innovation Project Manager. Mobility use cases and Waze knowledge.
 
 **[Slingshot](http://yslingshot.com/)**
 
-* Jason Still - Cloud Counsultant
+* Jason Still - Cloud Consultant.  Code creation.
 
 ## Denver
 
