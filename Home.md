@@ -8,6 +8,8 @@ Use this space to organized and provide ideas, and then the Projects area to fle
 
 [See collaborating cities!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
+This is the first project that is part of the [Open Government Partnership](https://www.gitbook.com/book/open-government-partnership/welcome/edit): city governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
+
 ## Process
 
 Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. The first organizational tech call happened Dec 13 ([recap](https://docs.google.com/document/d/10DN3vtHU5eplNfO2r3IXsrtx45MCppT8ROtZ8-nea74/edit)).
