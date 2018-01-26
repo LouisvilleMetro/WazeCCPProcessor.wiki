@@ -44,6 +44,7 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Bloomington, IN
 * Syracuse, NY
 * Cincinnati, OH
+* New Orleans, LA
 
 We'd love to have US states and international cities on board too.
 
