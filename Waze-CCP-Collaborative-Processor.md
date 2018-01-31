@@ -26,6 +26,7 @@ Cities interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
+* New Orleans, LA
 
 Cities interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
@@ -44,7 +45,6 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Bloomington, IN
 * Syracuse, NY
 * Cincinnati, OH
-* New Orleans, LA
 * Chattanooga, TN
 
 We'd love to have US states and international cities on board too.
