@@ -26,7 +26,7 @@ Cities interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
-* New Orleans, LA
+* New Orleans, LA (would like to help with ESRI GIS connector from RDS)
 
 Cities interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
