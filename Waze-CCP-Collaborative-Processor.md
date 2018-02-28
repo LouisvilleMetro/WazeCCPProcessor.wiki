@@ -20,7 +20,8 @@ Terraform.io is being used to support Microsoft Azure and Google Cloud.
 
 Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
-* Denver, CO (AWS code help) (deployed code to AWS) 
+* Denver, CO (AWS code help, Azure) (deployed code to AWS) 
+* NYC, NY (city volunteer)
 
 Cities interested in providing some AWS coding support
 * Boston, MA (AWS code help)
@@ -37,7 +38,7 @@ Cities interested investigating their Waze CCP agreement, then possibly willing 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade and collecting data)
 * Los Angeles, CA (forked and deployed and collecting data)
-* NYC, NY (city and Port Authority have agreement. MTA does not.)
+* NYC, NY (city and Port Authority have agreement. MTA does not. Uses Azure.)
 * Kansas City, MO
 * Seattle, WA
 * South Bend, IN
