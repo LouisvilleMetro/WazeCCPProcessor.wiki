@@ -6,9 +6,9 @@ Many cities are participating, and the following teams and people have contribut
 
 _Code:_ https://github.com/LouisvilleMetro/WazeCCPProcessor
 
-Louisville originated the project idea, organized the participating cities, created the initial code to store Waze data, developed the infrastructure documentation, maintains the project plan and wiki, and manages the repository.
+Louisville originated the project idea, organized the participating cities, created the initial code to store Waze data, developed the infrastructure documentation, maintains the project plan and wiki, aligned private company support, and manages the repository.
 
-**[Office of Civic Innovation](https://medium.com/louisville-metro-opi2)**, **OPI**, Mayor's Office
+**[Office of Civic Innovation](https://medium.com/louisville-metro-opi2)**, **OPI2**, Mayor's Office
 
 * [Michael Schnuerle](https://twitter.com/LouDataOfficer) - Data Officer. Project manager, organizer, coder, documentation.
 * [Ed Blayney](https://twitter.com/edblayney) - Innovation Project Manager. Mobility use cases and Waze knowledge.
@@ -40,3 +40,12 @@ The City and County of Denver is proud to participate as a collaborative technic
 * Emily Silverman                 -              Technical Program Manager, City and County of Denver
 * Michael Wright                  -             Director of Enterprise Architecture, City and County of Denver
  
+## New York City
+
+_Code:_ https://github.com/LouisvilleMetro/WazeCCPProcessor/pull/15
+
+Harry Davis is a NYC volunteer who helped create the database schema in Postgres.
+
+**[Mayor's Office of Data Analytics](http://www1.nyc.gov/site/analytics/index.page)**
+
+* [Harry Davis](https://twitter.com/hotmdog) - NYC Volunteer
