@@ -8,7 +8,7 @@ Use this space to organized and provide ideas, and then the Projects area to fle
 
 [See collaborating cities!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
-This is the first project that is part of the [Open Government Partnership](https://www.gitbook.com/book/open-government-partnership/welcome/edit): city governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
+This is the first project that is part of the [Open Government Collaboration](https://www.gitbook.com/book/open-government-collaboration/welcome/edit) (OGC): city governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
 
 ## Process
 
