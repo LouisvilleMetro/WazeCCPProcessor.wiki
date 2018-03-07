@@ -42,7 +42,7 @@ The City and County of Denver is proud to participate as a collaborative technic
 
 ## Bloomington, IN
 
-Cliff Ingham helped refine the sailboat in the logo for its third iteration.
+[Cliff Ingham](https://data.bloomington.in.gov/user/inghamn) helped refine the sailboat in the logo for its third iteration.
  
 ## New York City, NY
 
