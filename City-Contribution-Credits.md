@@ -2,7 +2,7 @@ This project is part of a larger initiative called the "Open Government Partners
 
 Many cities are participating, and the following teams and people have contributed their resources to this project.  [See Entire City List](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor).
 
-## Louisville
+## Louisville, KY
 
 _Code:_ https://github.com/LouisvilleMetro/WazeCCPProcessor
 
@@ -17,7 +17,7 @@ Louisville originated the project idea, organized the participating cities, crea
 
 * Jason Still - Cloud Consultant.  Code creation and architect.
 
-## Denver
+## Denver, CO
 
 _Code:_ https://github.com/CityofDenver/WazeCCPProcessorV1
 
@@ -39,8 +39,12 @@ The City and County of Denver is proud to participate as a collaborative technic
 * Paul Dreher                      -                 Denver Public Works Transportation & Mobility, Senior Engineer
 * Emily Silverman                 -              Technical Program Manager, City and County of Denver
 * Michael Wright                  -             Director of Enterprise Architecture, City and County of Denver
+
+## Bloomington, IN
+
+Cliff Ingham helped refine the sailboat in the logo for its third iteration.
  
-## New York City
+## New York City, NY
 
 _Code:_ https://github.com/LouisvilleMetro/WazeCCPProcessor/pull/15
 
