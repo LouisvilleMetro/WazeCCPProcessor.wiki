@@ -65,4 +65,4 @@ _Future_
 * Microsoft - We will be reaching out to Microsoft for support.
 * Google - We'd like to reach out to Google Cloud for support.
 * Code for America - We see some opportunity to collaborate with local brigades (like Anchorage has done)
-* [GovEx](https://govex.jhu.edu/) - Is looking to provide virtual and on-site training for traffic departments on how to use this tool and data tools.
+* [GovEx](https://govex.jhu.edu/) - Is looking to provide virtual and on-site training for traffic departments on how to use tools developed with this project and the Waze data.
