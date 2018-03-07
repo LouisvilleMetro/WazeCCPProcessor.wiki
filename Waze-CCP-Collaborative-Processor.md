@@ -9,12 +9,12 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Lambda
 * SNS Notifications
 * Cloudwatch
-* RDS (Serverless Aurora Postgres) 
+* RDS (Aurora Postgres) 
 * DynamoDB
 * Redshift
 * QuickSight
 
-Terraform.io is being used to support Microsoft Azure and Google Cloud.
+**Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
 
 ### 21 City Collaborators
 
@@ -65,3 +65,4 @@ _Future_
 * Microsoft - We will be reaching out to Microsoft for support.
 * Google - We'd like to reach out to Google Cloud for support.
 * Code for America - We see some opportunity to collaborate with local brigades (like Anchorage has done)
+* [GovEx](https://govex.jhu.edu/) - Is looking to provide virtual and on-site training for traffic departments on how to use this tool and data tools.
