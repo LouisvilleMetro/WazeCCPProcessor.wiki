@@ -8,4 +8,4 @@ Louisville started collecting AWS data on Nov 1.  Today it's 2.5GB of data acros
 
 There are Lambdas in the infrastructure now too, but they are in the free tier.
 
-Once we get the relational data base setup, and add other services, we'll know more about the final costs.  Right now we just don't know.  But we are expecting the whole system will be under $50-100 a month.
+Once we get the relational data base setup, and add other services, we'll know more about the final costs.  Right now we just don't know.  But we are expecting the whole system will be under $300 a month.  The main cost is the RDS that has to run every 2 minutes to ingest data.
