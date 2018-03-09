@@ -16,7 +16,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 
 **Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
 
-### 21 City Collaborators
+### 22 City Collaborators
 
 Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -28,6 +28,7 @@ Cities interested in providing some AWS coding support
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
 * New Orleans, LA (would like to help with ESRI GIS connector from RDS)
+* Joinville, Brazil (merging their own code into this effort)
 
 Cities interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
