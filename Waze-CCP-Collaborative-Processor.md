@@ -1,8 +1,10 @@
-# Participating Cities
+# Participating Partners
 
 [See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
 ### Skills
+**Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
+
 These are the kinds of skills we need to finish the project in Amazon AWS:
 
 * Terraform.io
@@ -15,29 +17,27 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-**Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
-
 ### 46 Collaborators
 
-Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
+Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
 * Denver, CO (AWS code help, Azure) (deployed code to AWS) 
 * NYC, NY (city volunteer)
 
-Cities interested in providing some AWS coding support
+Partners interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
 * New Orleans, LA (would like to help with ESRI GIS connector from RDS)
 * Joinville, Brazil (merging their own code into this effort)
 
-Cities interested investigating their Waze CCP agreement, then possibly willing to help
+Partners interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
 * San Francisco, CA (being reviewed by legal)
 * Sacramento, CA (looking at agreement. IT department may help with code effort.)
 * San Jose, CA (in legal for review)
 
-Cities expressing interest in deploying the final product, or the project in general
+Partners expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade and collecting data)
 * Los Angeles, CA (forked and deployed and collecting data)
 * NYC, NY (city and Port Authority have agreement, want to help. MTA does not. Uses Azure.)
