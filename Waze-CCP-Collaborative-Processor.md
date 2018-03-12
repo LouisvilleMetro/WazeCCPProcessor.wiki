@@ -17,7 +17,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 
 **Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
 
-### 39 Collaborators
+### 40 Collaborators
 
 Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -54,6 +54,7 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Toronto, Canada
 * Idaho, Transportation Department
 * Peru, Minister of Transportation and Communications
+* Chile, Undersecretary of Transport
 * Santa Fe, Argentina
 * Arlington, MA
 * Pleasanton, CA
