@@ -5,7 +5,8 @@
 ### Skills
 These are the kinds of skills we need to finish the project in Amazon AWS:
 
-* Cloud Formation (most important)
+* Terraform.io
+* Cloud Formation
 * Lambda
 * SNS Notifications
 * Cloudwatch
@@ -16,7 +17,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 
 **Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
 
-### 22 City Collaborators
+### 35 Collaborators
 
 Cities contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -39,7 +40,7 @@ Cities interested investigating their Waze CCP agreement, then possibly willing 
 Cities expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade and collecting data)
 * Los Angeles, CA (forked and deployed and collecting data)
-* NYC, NY (city and Port Authority have agreement. MTA does not. Uses Azure.)
+* NYC, NY (city and Port Authority have agreement, want to help. MTA does not. Uses Azure.)
 * Kansas City, MO
 * Seattle, WA
 * South Bend, IN
@@ -48,8 +49,20 @@ Cities expressing interest in deploying the final product, or the project in gen
 * Syracuse, NY
 * Cincinnati, OH
 * Chattanooga, TN
+* London, England
+* Austin, TX
+* Toronto, Canada
+* Idaho, Transportation Department
+* Peru, Minister of Transportation and Communications
+* Santa Fe, Argentina
+* Arlington, MA
+* Pleasanton, CA
+* Broussard, Quebec, Canada
+* Ghent, Belgium
+* Dayton Beach, FL
+* Washington, DC, Airport Authority
 
-We'd love to have US states and international cities on board too.
+We'd love to have more cities, states and international partners on board too.
 
 ### Other Collaborators
 
