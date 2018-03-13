@@ -17,7 +17,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-### 46 Collaborators
+### 49 Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -72,6 +72,9 @@ Partners expressing interest in deploying the final product, or the project in g
 * Muscatine, IA
 * Cobb County, GA
 * Surrey, BC, Canada
+* Frisco, TX
+* Lewisville, TX
+* Makati, Philippines
 
 We'd love to have more cities, states and international partners on board too.
 
