@@ -1,14 +1,14 @@
-This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into AWS using Cloud Formation.  
+This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into the cloud using Terraform.io for AWS, Azure, and GCP.
 
-Currently we have the end-to-end architecture recommendation defined, and have the data being saved to an S3 bucket.  Next we need to add to the Cloud Formation YAML and 1) setup a Lambda to process the JSON files into a RDS, and 2) provide tools to access the data and do analysis.
+Currently we have the end-to-end architecture recommendation defined, have the data being saved to an S3 bucket, and a relational database.  Next we need to 1) setup a Lambda to process the JSON files into a RDS, and 2) provide tools to access the data and do analysis.
 
 [See estimated costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
 
 Use this space to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks.  
 
-[See collaborating cities!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
+[See collaborating partners!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
-This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): city governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
+This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
 
 ## Process
 
@@ -20,7 +20,7 @@ We are organizing the city talent pool using Slack for general conversations, an
 1. Store Waze data (complete)
 1. Lambdas for Data Processor
 1. Alarm and notification system
-1. Data Store setup, likely Aurora PostgreSQL
+1. Data Store setup: Aurora PostgreSQL (complete)
 
 **Phase 2**
 1. QuickSight and Visualization/Analysis templates
@@ -34,6 +34,6 @@ See all the projects, cards, and issues organized in our [Git Project area](http
 
 Louisville's Innovation Team will finish this project no matter what. We will continue to look for funding to pay our tech consultant, and publish the results and code here.  
 
-But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively.  Louisville is calling this 'Gov in the Open.'
+But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively. 
 
 
