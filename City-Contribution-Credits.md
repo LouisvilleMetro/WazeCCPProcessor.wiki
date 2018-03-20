@@ -1,6 +1,6 @@
-This project is part of a larger initiative called the "Open Government Partnership": _city governments pooling technical talent to collaborate on projects with reproducible, impactful results to save time and money._
+This project is part of a larger initiative called the "[Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/)": _governments pooling technical talent to collaborate on projects with reproducible, impactful results to save time and money._
 
-Many cities are participating, and the following teams and people have contributed their resources to this project.  [See Entire City List](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor).
+Many cities, states, counties, and countries are participating, and the following teams and people have contributed their resources to this project.  [See Entire City List](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor).
 
 ## Louisville, KY
 
