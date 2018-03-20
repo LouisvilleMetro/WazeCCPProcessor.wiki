@@ -7,7 +7,7 @@
 
 These are the kinds of skills we need to finish the project in Amazon AWS:
 
-* Terraform.io
+* [Terraform.io](https://www.terraform.io)
 * Cloud Formation
 * Lambda
 * SNS Notifications
@@ -17,7 +17,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-### 56 Collaborators
+### 57 Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -82,6 +82,7 @@ Partners expressing interest in deploying the final product, or the project in g
 * Oakland, CA
 * Truckee PD, CA
 * Massachusetts DOT
+* Lake County, IL, DOT
 
 We'd love to have more cities, states and international partners on board too.
 
@@ -89,7 +90,7 @@ We'd love to have more cities, states and international partners on board too.
 
 _Current_
 
-* Presidential Innovation Fellows - Three fellows have committed to contributing!
+* Presidential Innovation Fellows - Three fellows have committed to contributing.
 * Waze - supporting this project by promoting it to CCP partners.
 * USDOT - Louisville is collaborating with USDOT by using knowledge from this project for their Secure Data Commons initiative.
 * Amazon - Talking with them about how they can support governments on this project.
