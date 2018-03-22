@@ -16,17 +16,22 @@ Louisville is organizing willing participants by email and a new Slack channel. 
 
 We are organizing the city talent pool using Slack for general conversations, and Git Projects and Issues to assign tasks, where people can do code branches then merge back updates.  We started with our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) and built tasks in Git Projects and allow people to pick cards. General phases are:
 
-**Phase 1**
-1. Store Waze data (complete)
+**Phase 1** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1)
+1. Store Waze data (complete) - [Read instructions on how to deploy it here](https://github.com/LouisvilleMetro/WazeCCPProcesso)
 1. Lambdas for Data Processor
 1. Alarm and notification system
 1. Data Store setup: Aurora PostgreSQL (complete)
 
-**Phase 2**
-1. QuickSight and Visualization/Analysis templates
+_Look at our progress on completing Phase 1 here_: [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) - [architecture diagram](https://github.com/LouisvilleMetro/WazeCCPProcessor/blob/feature/terraform-buildout/docs/Current%20Architecture.png) - [issues list](https://github.com/LouisvilleMetro/WazeCCPProcessor/issues?q=is%3Aissue+label%3A%22Phase+1+RDS%22+sort%3Acreated-asc)
 
-**Phase 3**
+**Phase 2** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/2)
+1. QuickSight and Visualization/Analysis templates
+2. Historic and real-time map
+
+**Phase 3** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/3)
 1. API Access
+
+**MultiCloud Support** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/4)
 
 See all the projects, cards, and issues organized in our [Git Project area](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects).
 
