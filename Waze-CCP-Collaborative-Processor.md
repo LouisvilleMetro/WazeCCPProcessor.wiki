@@ -17,7 +17,7 @@ These are the kinds of skills we need to finish the project in Amazon AWS:
 * Redshift
 * QuickSight
 
-### 58 Collaborators
+### 59 Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -80,10 +80,11 @@ Partners expressing interest in deploying the final product, or the project in g
 * Port of Le Havre, France
 * North Texas NCTCOG, TX
 * Oakland, CA
-* Truckee PD, CA
+* Truckee, CA
 * Massachusetts DOT
 * Lake County, IL, DOT
 * Portland, OR
+* Debrecen, Hungary (has their own code + DB, willing to share)
 
 We'd love to have more cities, states and international partners on board too.
 
@@ -103,3 +104,4 @@ _Future_
 * Microsoft - We will be reaching out to Microsoft for support.
 * Google - We'd like to reach out to Google Cloud for support.
 * Code for America - We see some opportunity to collaborate with local brigades (like Anchorage has done)
+* ESRI, [Koop](http://koopjs.github.io/) - Andrew Stauffer has done this with their ArcGIS Open Data product 
