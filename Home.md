@@ -1,23 +1,39 @@
-This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into the cloud using Terraform.io for AWS, Azure, and GCP.
+This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into the cloud using Terraform.io for Amazon AWS, Microsoft Azure, and Google Cloud.
 
-Currently we have the end-to-end architecture recommendation defined, have the data being saved to an S3 bucket, and a relational database.  Next we need to 1) setup a Lambda to process the JSON files into a RDS, and 2) provide tools to access the data and do analysis.
+Currently we have the end-to-end architecture recommendation defined, have the data being saved to a S3 bucket, and a relational database setup.  Next we need to 1) finish the JSON files to RDS processor, and 2) provide tools to access the data and do analysis.
 
 [See estimated costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
 
-Use this space to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks.  
+## Collaboration
+
+This Wiki space is used to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks with Git Issues.  
+
+This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
 
 [See collaborating partners!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
-This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
+## Similar Open Source Efforts
+
+* Joinville Brazil has [published their code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) which is Python and PostgreSQL based and has predictive modeling.  They are looking at merging into this effort.
+* Andrew Stauffer has created a processor using [Koop.js](http://koopjs.github.io/) for ESRI, and might be sharing the code.
+* Kentucky Department of Transportation will soon be sharing code for a Kafka/Spark/Hadoop solution.
+* Debrecen Hungary has a project they will be sharing.
+
+_Closed Source Efforts_
+
+* USDOT is building a system called the Secure Data Commons that will allow partners to view historic Waze data for their area in a secure online system.  The code won't be shared, but the system will be free. [PDF Presentation](https://www.its.dot.gov/presentations/2017/Waze_Partner_Summit20171017.pdf)
+* ESRI has a server you can buy called the GeoEvent Processor that has a Waze feature layer already setup.
+* OpenDataSoft has a [Waze module](https://www.opendatasoft.com/2017/06/28/opendatasoft-partners-waze-deliver-unprecedented-transportation-oriented-smart-cities-initiative/) that you can use if you pay for their product.
+* [Trafmine](https://trafmine.com/how-it-works) has an online site that lets you view area historic Waze data on a map.
 
 ## Process
 
 Louisville is organizing willing participants by email and a new Slack channel.  Trying to find out the tech resources (people) available in each city. The first organizational tech call happened Dec 13 ([recap](https://docs.google.com/document/d/10DN3vtHU5eplNfO2r3IXsrtx45MCppT8ROtZ8-nea74/edit)).
 
-We are organizing the city talent pool using Slack for general conversations, and Git Projects and Issues to assign tasks, where people can do code branches then merge back updates.  We started with our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/master/docs) diagrams ([PDF](https://github.com/LouisvilleMetro/WazeCCPProcessor/raw/master/docs/Metro%20Waze%20Proposed%20Architecture.pdf)) and built tasks in Git Projects and allow people to pick cards. General phases are:
+We are organizing the city talent pool using Slack for general conversations, and Git Projects and Issues to assign tasks, where people can do code branches then merge back updates.  We started with our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/blob/feature/terraform-buildout/docs/Current%20Architecture.png) diagrams and built tasks in Git Projects and allow people to pick cards. General phases are:
 
 **Phase 1** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1)
-1. Store Waze data (complete) - [Read instructions on how to deploy it here](https://github.com/LouisvilleMetro/WazeCCPProcesso)
+1. Store Waze data (complete) - [Read instructions on how to deploy it here](https://github.com/LouisvilleMetro/WazeCCPProcessor)
 1. Lambdas for Data Processor
 1. Alarm and notification system
 1. Data Store setup: Aurora PostgreSQL (complete)
@@ -39,6 +55,6 @@ See all the projects, cards, and issues organized in our [Git Project area](http
 
 Louisville's Innovation Team will finish this project no matter what. We will continue to look for funding to pay our tech consultant, and publish the results and code here.  
 
-But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively. 
+But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively. See the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) for more details.
 
 
