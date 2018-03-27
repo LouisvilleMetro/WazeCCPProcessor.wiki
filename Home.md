@@ -15,7 +15,7 @@ This is the first project that is part of the [Open Government Coalition](https:
 ## Similar Open Source Efforts
 
 * Joinville Brazil has [published their code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) which is Python and PostgreSQL based and has predictive modeling.  They are looking at merging into this effort.
-* Andrew Stauffer has created a processor using [Koop.js](http://koopjs.github.io/) for ESRI, and might be sharing the code.
+* Andrew Stauffer has created a processor using [Koop.js](http://koopjs.github.io/) for ESRI and the [code is here](https://github.com/jseppi/koop-geojson-file).
 * Kentucky Department of Transportation will soon be sharing code for a Kafka/Spark/Hadoop solution.
 * Debrecen Hungary has a project they will be sharing.
 
