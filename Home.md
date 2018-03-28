@@ -4,7 +4,7 @@ Currently we have the end-to-end architecture recommendation defined, have the d
 
 ## Big News! Company to Work on Project
 
-_March 30, 2018_ - An established local company in Louisville, KY called [Slingshot](http://www.yslingshot.com) has volunteered complete all of [Phase 1](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1) starting next week!  They have Terraform skills and are AWS Certified developers.  They did most of the work you see in this repo in conjunction with the city for just $2K, and really understand the Waze data and use cases.  They'll be developing in the open here with all of us on Git in this [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) and in Slack.
+_March 30, 2018_ - An established local company in Louisville, KY called [Slingshot](http://www.yslingshot.com) has volunteered to complete all of [Phase 1](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1) starting next week!  They have Terraform skills and are AWS Certified developers.  They did most of the work you see in this repo in conjunction with the city for just $2K, and really understand the Waze data and use cases.  They'll be developing in the open here with all of us on Git in this [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) and in Slack.
 
 ## Collaboration
 
