@@ -23,13 +23,13 @@ Partners contributing code ([see contribution credits](https://github.com/Louisv
 * Louisville, KY (main organizer, led by Chief Data Officer)
 * Denver, CO (AWS code help, Azure) (deployed code to AWS) 
 * NYC, NY (city volunteer)
+* Joinville, Brazil (merging their [own code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) into this effort)
 
 Partners interested in providing some AWS coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
 * New Orleans, LA (would like to help with ESRI GIS connector from RDS)
-* Joinville, Brazil (merging their own code into this effort)
 
 Partners interested investigating their Waze CCP agreement, then possibly willing to help
 * Chicago, IL (in legal)
