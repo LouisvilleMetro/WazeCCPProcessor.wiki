@@ -3,7 +3,7 @@
 [See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
 ### Skills
-**Terraform.io** is being used in all of our code to support Microsoft Azure and Google Cloud.
+**Terraform.io** is being used in all of our code to support Amazon AWS, Microsoft Azure, and Google Cloud.
 
 These are the kinds of skills we need to finish the project in Amazon AWS:
 
