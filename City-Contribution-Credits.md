@@ -15,7 +15,9 @@ Louisville originated the project idea, organized the participating cities, crea
 
 **[Slingshot](http://yslingshot.com/)**
 
-* Jason Still - Cloud Consultant.  Code creation and architect.
+Volunteered their time to complete all of [Phase 1](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1) at no cost
+
+* Jason Still - AWS Certified Cloud Consultant.  Code creation, Terraform, and architect.
 
 ## Denver, CO
 
