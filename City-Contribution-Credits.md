@@ -53,3 +53,9 @@ Harry Davis is a NYC volunteer who helped create the database schema in Postgres
 **[Mayor's Office of Data Analytics](http://www1.nyc.gov/site/analytics/index.page)**
 
 * [Harry Davis](https://twitter.com/hotmdog) - NYC Volunteer
+
+## Joinville, Brazil
+
+_Code:_ https://github.com/GabrielBogo/Joinville-Smart-Mobility
+
+Gabriel Bogo is working to [merge his code](https://github.com/LouisvilleMetro/WazeCCPProcessor/pull/25) into this project and has helped extensively with the schema.
