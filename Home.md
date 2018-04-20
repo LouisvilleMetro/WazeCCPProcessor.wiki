@@ -29,6 +29,7 @@ _Closed Source Efforts_
 * ESRI has a server you can buy called the GeoEvent Processor that has a Waze feature layer already setup.
 * OpenDataSoft has a [Waze module](https://www.opendatasoft.com/2017/06/28/opendatasoft-partners-waze-deliver-unprecedented-transportation-oriented-smart-cities-initiative/) that you can use if you pay for their product.
 * [Trafmine](https://trafmine.com/how-it-works) has an online site that lets you view area historic Waze data on a map.
+* [Carto and Traffico](https://carto.com/solutions/traffico/) are partnering on a paid solution.
 
 ## Process
 
