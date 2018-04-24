@@ -4,7 +4,16 @@ Currently we have the end-to-end architecture recommendation defined, have the d
 
 ## News and Updates
 
-### Company to Work on Project
+### Amazon Sponsoring Project Development
+
+_April 24, 2018_ - Amazon has sponsored AWS Certified Partner Slingshot to develop the entire Proof of Concept.
+This provides resources for Slingshot to complete the database, APIs, Map, and Traffic Study Tool. Slingshot is doing the work while collaborating with govs on Git. The benefit is development moves much faster, and govs can focus on needs and use cases more than code.
+
+Amazon is also proving AWS credits to US govs who contribute funding to Slingshot for the sustainability and reliability of the project, which is important to Waze.  This gov funding supports road map coordination and planning, Github code management (mergers, pull request auditing, code cleaning, QA), implementing features, project management, and updates as Waze data feed and the cloud services’ offerings change.   More details coming soon.
+
+Louisville is offering to help project management these efforts and coordinations for free to help keep the project successful.
+
+### Company Working on Project for Free
 
 _March 30, 2018_ - An established local company in Louisville, KY called [Slingshot](http://www.yslingshot.com) has volunteered to complete all of [Phase 1](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1) starting next week!  They have Terraform skills and are AWS Certified developers.  They did most of the work you see in this repo in conjunction with the city for just $2K, and really understand the Waze data and use cases.  They'll be developing in the open here with all of us on Git in this [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) and in Slack.
 
