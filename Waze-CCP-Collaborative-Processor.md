@@ -89,6 +89,20 @@ Partners expressing interest in deploying the final product, or the project in g
 
 We'd love to have more cities, states and international partners on board too.
 
+
+## Premier Project Sponsors
+
+Organizations that are helping to fund, manage, promote, and support the project.
+
+![Sponsors](https://i.imgur.com/lKyadYX.jpg)
+
+### Platinum, Gold, Silver Sponsors
+
+No sponsors yet...
+
+If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
+
+
 ### Other Collaborators
 
 _Current_
