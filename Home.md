@@ -8,7 +8,7 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 ![Sponsors](https://i.imgur.com/lKyadYX.jpg)
 
-### Silver, Gold and Platinum Sponsors
+### Platinum, Gold, Silver Sponsors
 
 No sponsors yet...
 
