@@ -2,6 +2,18 @@ This is the place to coordinate our efforts into finishing this project: process
 
 Currently we have the end-to-end architecture recommendation defined, have the data being saved to a S3 bucket, and a relational database setup.  Next we need to 1) finish the JSON files to RDS processor, and 2) provide tools to access the data and do analysis. [See estimated cloud costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
 
+## Premier Project Sponsors
+
+Organizations that are helping to fund, manage, promote, and support the project.
+
+![Sponsors](https://i.imgur.com/lKyadYX.jpg)
+
+### Silver, Gold and Platinum Sponsors
+
+No sponsors yet...
+
+If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
+
 ## News and Updates
 
 ### Amazon Sponsoring Project Development
