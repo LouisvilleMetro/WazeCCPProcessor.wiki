@@ -76,6 +76,9 @@ Partners explicitly expressing interest in deploying the final product, or the p
 
 We'd love to have more cities, states and international partners on board too.
 
+## Waze CCP Partners
+
+This project has the potential to be useful for all 600+ [Waze Connected Citizen Program](https://www.waze.com/ccp) participating governments around the globe, many of whom are building an expensive, custom, non-reproducible solution.    The Waze data has [many defined use cases](https://www.waze.com/ccp/casestudies), and you can see more in their [600 Partners blog post](https://blog.waze.com/2018/04/waze-celebrates-600-connected-citizens.html).
 
 ## Premier Project Sponsors
 
