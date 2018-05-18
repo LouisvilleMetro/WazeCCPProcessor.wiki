@@ -2,22 +2,9 @@
 
 [See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
-### Skills
-**Terraform.io** is being used in all of our code to support Amazon AWS, Microsoft Azure, and Google Cloud.
+There are over 60 cities, counties, states, and countries that have deployed the solution, helped contribute code, or are interested in using the project.  
 
-These are the kinds of skills we need to finish the project in Amazon AWS:
-
-* [Terraform.io](https://www.terraform.io)
-* Cloud Formation
-* Lambda
-* SNS Notifications
-* Cloudwatch
-* RDS (Aurora Postgres) 
-* DynamoDB
-* Redshift
-* QuickSight
-
-### 60 Collaborators
+### 60+ Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -37,7 +24,7 @@ Partners interested investigating their Waze CCP agreement, then possibly willin
 * Sacramento, CA (looking at agreement. IT department may help with code effort.)
 * San Jose, CA (in legal for review)
 
-Partners expressing interest in deploying the final product, or the project in general
+Partners explicitly expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade and collecting data)
 * Los Angeles, CA (forked and deployed and collecting data)
 * NYC, NY (city and Port Authority have agreement, want to help. MTA does not. Uses Azure.)
@@ -98,7 +85,7 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 ### Platinum, Gold, Silver Sponsors
 
-No sponsors yet...
+_No paying government supporters yet..._
 
 If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
@@ -110,13 +97,29 @@ _Current_
 * Presidential Innovation Fellows - Three fellows have committed to contributing.
 * Waze - supporting this project by promoting it to CCP partners.
 * USDOT - Louisville is collaborating with USDOT by using knowledge from this project for their Secure Data Commons initiative.
-* Amazon - Talking with them about how they can support governments on this project.
+* Amazon - Funding the project's development through a vendor, and offering free AWS credits to cities who contribute.
 * [GovEx](https://govex.jhu.edu/) - Is looking to provide virtual and on-site training for traffic departments on how to use tools developed with this project and the Waze data.
 
 _Future_
 
 * 18F, USDS, xD - We would like to connect with them.
-* Microsoft - We will be reaching out to Microsoft for support.
+* Microsoft - We will be reaching out to Microsoft for Azure support.
 * Google - We'd like to reach out to Google Cloud for support.
 * Code for America - We see some opportunity to collaborate with local brigades (like Anchorage has done)
 * ESRI, [Koop](http://koopjs.github.io/) - Andrew Stauffer has done this with their ArcGIS Open Data product 
+* Carto - Would like to build a direct integration
+
+### Skills
+**Terraform.io** is being used in all of our code to support Amazon AWS, Microsoft Azure, and Google Cloud.
+
+For AWS, are the kinds of skills we need help with to finish the project:
+
+* [Terraform.io](https://www.terraform.io)
+* Cloud Formation
+* Lambda
+* SNS Notifications
+* Cloudwatch
+* RDS (Aurora Postgres) 
+* DynamoDB
+* Redshift
+* QuickSight
