@@ -1,6 +1,6 @@
 This is the place to coordinate our efforts into finishing this project: processing your Waze CCP data feed into the cloud using Terraform.io for Amazon AWS, Microsoft Azure, and Google Cloud.
 
-Currently we have the end-to-end architecture recommendation defined, have the data being saved to a S3 bucket, and a relational database setup.  Next we need to 1) finish the JSON files to RDS processor, and 2) provide tools to access the data and do analysis. [See estimated cloud costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
+Currently we have the end-to-end architecture complete, have the data being saved to a S3 bucket, and a relational database setup.  Next we need to finish the APIs, and provide more tools to access the data and do analysis on defined use cases. [See estimated cloud costs.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/AWS-Costs)
 
 ## Premier Project Sponsors
 
@@ -10,7 +10,7 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 ### Platinum, Gold, Silver Sponsors
 
-No sponsors yet...
+_No sponsors yet..._
 
 If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
