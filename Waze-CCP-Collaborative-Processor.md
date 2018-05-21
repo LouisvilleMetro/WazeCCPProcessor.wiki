@@ -74,8 +74,9 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * Debrecen, Hungary (has their own code + DB, willing to share)
 * Budapest, Hungary
 * Miraflores, Lima, Peru (deployed and used code)
+* Delaware DOT
 
-We'd love to have more cities, states and international partners on board too.
+We'd love to have more cities, states and international partners on board.
 
 ## Waze CCP Partners
 
