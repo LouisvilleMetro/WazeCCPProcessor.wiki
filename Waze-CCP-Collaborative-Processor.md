@@ -4,7 +4,7 @@
 
 There are over 60 cities, counties, states, and countries that have deployed the solution, helped contribute code, or are interested in using the project.  
 
-### 60+ Collaborators
+### 77+ Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -75,6 +75,21 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * Budapest, Hungary
 * Miraflores, Lima, Peru (deployed and used code)
 * Delaware DOT
+* Sandy Springs, GA
+* Woolwich, Canada
+* Memphis, TN
+* Barrie, Canada
+* Fort Worth, TX
+* Tampa, FL
+* Louisiana, DOT
+* College Station, TX
+* Sydney, Australia
+* Sugar Land, TX
+* Evanston, IL
+* Santa Clara County, CA
+* Roanoke, VA
+* University of Chicago
+* Naperville, IL
 
 We'd love to have more cities, states and international partners on board.
 
