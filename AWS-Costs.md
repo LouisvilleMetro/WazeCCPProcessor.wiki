@@ -1,11 +1,11 @@
-Here we can publish our AWS cost info as the project evolves.
+Here we will publish AWS cost info as the project evolves.
 
-This will vary based on your Waze users base (Waze can tell you yours I think).  Here's an idea of the costs of the Cloud Formation code so far for the raw data 2-minute storage.  
+This will not vary much based on your Waze users base or city size, since the main cost is just in running the database, not the amount of data you store.  Here's an idea of the costs of the AWS Cloud Formation code so far for the raw data 2-minute storage into an RDS.  
 
-**Louisville**
+**Cost Breakdown**
 
-Louisville started collecting AWS data on Nov 1.  Today it's 2.5GB of data across 26K JSON files in an S3 bucket.  That's 9 cents a month for 2.5GB.   So it's about 2GB of data month.  After a year it will be 24GB, so **50 cents** or so.  
+Louisville started collecting AWS data on Nov 1.  As of June 2018 it is 12GB of data across 155K JSON files in an S3 bucket.  It's about 8 cents for 2GB of data per month.  After a year it will be 24GB, so **50 cents** in total per month.  
 
 There are Lambdas in the infrastructure now too, but they are in the free tier.
 
-Now that the relational data base is setup, and all the other services, we know more about the final costs.  The whole system is around $200 a month.  The main cost is the RDS that has to run every 2 minutes to ingest data.  We do [have a plan to get the cost to under $100 a month](https://github.com/LouisvilleMetro/WazeCCPProcessor/issues/32) by splitting the database into a real-time and a historic one.
+The main cost is the relational database. This is around $200 a month.  The RDS has to run every 2 minutes to ingest data.  We do [have a plan to get the cost to under $100 a month](https://github.com/LouisvilleMetro/WazeCCPProcessor/issues/32) by splitting the database into a real-time and a historic one.
