@@ -58,29 +58,29 @@ Louisville is organizing willing participants by email and a new Slack channel. 
 
 We are organizing the city talent pool using Slack for general conversations, and Git Projects and Issues to assign tasks, where people can do code branches then merge back updates.  We started with our [architecture](https://github.com/LouisvilleMetro/WazeCCPProcessor/blob/feature/terraform-buildout/docs/Current%20Architecture.png) diagrams and built tasks in Git Projects and allow people to pick cards. General phases are:
 
-**Phase 1** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1)
+**Phase 1** - (complete) [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1)
 1. Store Waze data (complete) - [Read instructions on how to deploy it here](https://github.com/LouisvilleMetro/WazeCCPProcessor)
-1. Lambdas for Data Processor
-1. Alarm and notification system
+1. Lambdas for Data Processor (complete)
+1. Alarm and notification system (complete)
 1. Data Store setup: Aurora PostgreSQL (complete)
 
 _Look at our progress on completing Phase 1 here_: [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) - [architecture diagram](https://github.com/LouisvilleMetro/WazeCCPProcessor/blob/feature/terraform-buildout/docs/Current%20Architecture.png) - [issues list](https://github.com/LouisvilleMetro/WazeCCPProcessor/issues?q=is%3Aissue+label%3A%22Phase+1+RDS%22+sort%3Acreated-asc)
 
-**Phase 2** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/2)
+**Phase 2** - (in progress) [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/2)
 1. QuickSight and Visualization/Analysis templates
 2. Historic and real-time map
 
-**Phase 3** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/3)
+**Phase 3** - (in progress) [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/3)
 1. API Access
 
-**MultiCloud Support** - [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/4)
+**MultiCloud Support** - (in progress) [Project Link](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/4)
 
 See all the projects, cards, and issues organized in our [Git Project area](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects).
 
 ## Goal
 
-Louisville's Innovation Team will finish this project no matter what. We will continue to look for funding to pay our tech consultant, and publish the results and code here.  
+Louisville's Innovation Team is project managing the project roadmap with Slingshot and other cities, funded by Amazon.  We will continue to look for funding to sustain the project, and publish the results and code here.  
 
-But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively. See the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) for more details.
+But by having cities working together pooling our in-house talent, skills and experience, we can complete projects faster and at little cost. We want to gather government employees to work on reproducible tech projects that benefit multiple cities collaboratively. See the [Open Government Coalition](https://www.govintheopen.com) for more details.
 
 
