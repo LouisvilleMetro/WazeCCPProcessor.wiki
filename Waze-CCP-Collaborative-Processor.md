@@ -2,7 +2,33 @@
 
 [See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
-There are over 60 cities, counties, states, and countries that have deployed the solution, helped contribute code, or are interested in using the project.  
+There are many cities, counties, states, and countries that have deployed the solution, helped contribute code, or are interested in using the project.  
+
+### Feedback from Government Participants
+
+* "Love everything about this project."
+* "This is how software should be developed."
+* "Great national collaborative project."
+* "Very excited about it."
+* "I think it is an amazing idea! "
+* "I think it's great to collaborate with these open source options in a consistent workflow."
+* "I am all for it."
+* "I think it is a wonderful helpful solution for many cities."
+* "Kudos to the team for all their efforts and sharing with the community."
+* "This is really a great initiative and will make it a lot easier to work with Waze data and avoid every city has to start from scratch!"
+* "Thank you for sharing this exciting opportunity!"
+
+### Deployed the Solution
+
+Governments who have taken this free code and deployed the Waze data processor to their cloud.
+
+* Louisville, KY
+* Anchorage, AK (from a plane!)
+* Joinville, Brazil
+* Miraflores, Lima, Perú
+* Denver, CO
+* Los Angeles, CA
+* Perú, Minister of Transportation
 
 ### 77+ Collaborators
 
@@ -12,13 +38,13 @@ Partners contributing code ([see contribution credits](https://github.com/Louisv
 * NYC, NY (city volunteer)
 * Joinville, Brazil (merging their [own code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) into this effort)
 
-Partners interested in providing some AWS coding support
+Partners interested in providing some coding support
 * Boston, MA (AWS code help)
 * Pittsburgh, PA (Azure help, server)
 * Philly, PA 
 * New Orleans, LA (would like to help with ESRI GIS connector from RDS)
 
-Partners interested investigating their Waze CCP agreement, then possibly willing to help
+Partners interested starting their Waze CCP agreement, then willing to help
 * Chicago, IL (in legal)
 * San Francisco, CA (being reviewed by legal)
 * Sacramento, CA (looking at agreement. IT department may help with code effort.)
@@ -107,7 +133,7 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 _No paying government supporters yet..._
 
-If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
+If you are a government or private company who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
 
 ### Other Collaborators
