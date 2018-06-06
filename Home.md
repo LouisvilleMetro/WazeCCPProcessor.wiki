@@ -21,7 +21,7 @@ This Wiki space is used to organized and provide ideas, and then the Projects ar
 
 This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
 
-[See collaborating partners!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
+[See collaborating govs, partners, and who has used the project!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
 ## News and Updates
 
