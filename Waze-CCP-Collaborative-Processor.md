@@ -158,9 +158,10 @@ _Future_
 ### Skills
 **Terraform.io** is being used in all of our code to support Amazon AWS, Microsoft Azure, and Google Cloud.
 
+* [Terraform.io](https://www.terraform.io) - cloud agnostic infrastructure-as-code
+
 For AWS, are the kinds of skills we need help with to finish the project:
 
-* [Terraform.io](https://www.terraform.io)
 * Cloud Formation
 * Lambda
 * SNS Notifications
@@ -169,3 +170,5 @@ For AWS, are the kinds of skills we need help with to finish the project:
 * DynamoDB
 * Redshift
 * QuickSight
+
+We'd like to finish the Azure and Google Cloud portions of the solution (both about 80% complete thanks to Terraform) but need some funding for that part.
