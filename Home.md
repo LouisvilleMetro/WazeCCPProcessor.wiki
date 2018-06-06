@@ -14,6 +14,15 @@ _No sponsors yet..._
 
 If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
+
+## Collaboration
+
+This Wiki space is used to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks with Git Issues.  
+
+This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
+
+[See collaborating partners!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
+
 ## News and Updates
 
 ### Amazon Sponsoring Project Development
@@ -29,13 +38,6 @@ Louisville is offering to help project management these efforts and coordination
 
 _March 30, 2018_ - An established local company in Louisville, KY called [Slingshot](http://www.yslingshot.com) has volunteered to complete all of [Phase 1](https://github.com/LouisvilleMetro/WazeCCPProcessor/projects/1) starting next week!  They have Terraform skills and are AWS Certified developers.  They did most of the work you see in this repo in conjunction with the city for just $2K, and really understand the Waze data and use cases.  They'll be developing in the open here with all of us on Git in this [branch code](https://github.com/LouisvilleMetro/WazeCCPProcessor/tree/feature/terraform-buildout) and in Slack.
 
-## Collaboration
-
-This Wiki space is used to organized and provide ideas, and then the Projects area to flesh out the to-do lists and tasks with Git Issues.  
-
-This is the first project that is part of the [Open Government Coalition](https://open-government-coalition.gitbooks.io/welcome/content/) (OGC): governments pooling technical talent to collaborate on projects with reproducible, impactful results, saving time and money.
-
-[See collaborating partners!](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/Waze-CCP-Collaborative-Processor)
 
 ## Similar Open Source Efforts
 
