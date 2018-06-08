@@ -30,7 +30,7 @@ Governments who have taken this free code and deployed the Waze data processor t
 * Los Angeles, CA
 * Perú, Minister of Transportation
 
-### 77+ Collaborators
+### 80+ Collaborators
 
 Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
 * Louisville, KY (main organizer, led by Chief Data Officer)
@@ -116,6 +116,7 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * Roanoke, VA
 * University of Chicago
 * Naperville, IL
+* Wisconson
 
 We'd love to have more cities, states and international partners on board.
 
