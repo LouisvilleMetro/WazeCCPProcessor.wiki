@@ -116,7 +116,7 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * Roanoke, VA
 * University of Chicago
 * Naperville, IL
-* Wisconson
+* Wisconsin DOT
 
 We'd love to have more cities, states and international partners on board.
 
