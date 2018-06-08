@@ -117,6 +117,7 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * University of Chicago
 * Naperville, IL
 * Wisconsin DOT
+* Winnipeg, Canada
 
 We'd love to have more cities, states and international partners on board.
 
