@@ -29,6 +29,9 @@ Governments who have taken this free code and deployed the Waze data processor t
 * Denver, CO
 * Los Angeles, CA
 * Perú, Minister of Transportation
+* Centennial, CO
+* Slingshot (tech company)
+* InterDev (tech company)
 
 ### 80+ Collaborators
 
