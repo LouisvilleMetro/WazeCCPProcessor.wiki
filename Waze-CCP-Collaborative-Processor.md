@@ -23,7 +23,7 @@ There are many cities, counties, states, and countries that have deployed the so
 Governments who have taken this free code and deployed the Waze data processor to their cloud.
 
 * Louisville, KY
-* Anchorage, AK (from a plane!)
+* Anchorage, AK ([from a plane](https://twitter.com/brendanbabb/status/994314335634604032)!)
 * Joinville, Brazil
 * Miraflores, Lima, Perú
 * Denver, CO
