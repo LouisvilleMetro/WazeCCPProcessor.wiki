@@ -32,6 +32,7 @@ Governments who have taken this free code and deployed the Waze data processor t
 * Centennial, CO
 * Slingshot (tech company)
 * InterDev (tech company)
+* New Zealand, Transport Agency
 
 ### 80+ Collaborators
 
@@ -83,7 +84,6 @@ Partners explicitly expressing interest in deploying the final product, or the p
 * Centennial, CO
 * Guayaquil, Ecuador
 * Lo Barnechea, Santiago, Chile
-* New Zealand
 * California, DoT
 * Muscatine, IA
 * Cobb County, GA
