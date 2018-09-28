@@ -2,7 +2,7 @@ List of use cases once you deploy the project to your cloud.  See all the ways t
 
 # Traffic Study Replacement
 
-Instead of paying $50K for a multi-week traffic study to see if your road configuration changes had an impact, instead you can use this Waze cloud database for free for instant, unlimited results.  We are working on integrating our Power BI template which can replace traffic studies into this project.
+Instead of paying $50K for a multi-week traffic study to see if your road configuration changes had an impact, instead you can use this Waze cloud database for free for instant, unlimited results.  We have a Power BI template which can replace traffic studies integrated into this project.  Read: [How to do free traffic studies](https://medium.com/louisville-metro-opi2/how-we-do-free-traffic-studies-with-waze-data-and-how-you-can-too-a550b0728f65).
 
 # Hot Spot Analysis
 
