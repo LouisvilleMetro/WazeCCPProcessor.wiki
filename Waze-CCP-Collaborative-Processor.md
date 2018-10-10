@@ -33,6 +33,7 @@ Governments who have taken this free code and deployed the Waze data processor t
 * Slingshot (tech company)
 * InterDev (tech company)
 * New Zealand, Transport Agency
+* Prague, Czech Republic
 
 ### 80+ Collaborators
 
