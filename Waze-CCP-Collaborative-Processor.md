@@ -133,7 +133,7 @@ This project has the potential to be useful for all 600+ [Waze Connected Citizen
 
 Organizations that are helping to fund, manage, promote, and support the project.
 
-![Sponsors](https://i.imgur.com/lKyadYX.jpg)
+![Sponsors](https://i.imgur.com/IJh5FBy.jpg)
 
 ### Platinum, Gold, Silver Sponsors
 
