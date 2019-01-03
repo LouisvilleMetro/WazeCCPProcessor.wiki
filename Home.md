@@ -8,17 +8,15 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 ![Sponsors](https://i.imgur.com/yjT2Y8u.jpg)
 
-### Platinum, Gold, Silver Sponsors
-
-## Silver Sponsors ($1-4K)
+### Silver Sponsors ($1-4K)
 
 1. Centennial, CO
 
-## Gold Sponsor ($5-9K)
+### Gold Sponsor ($5-9K)
 
 1. ...
 
-## Platinum Sponsor ($10K+)
+### Platinum Sponsor ($10K+)
 
 1. ...
 
