@@ -42,6 +42,8 @@ Partners contributing code ([see contribution credits](https://github.com/Louisv
 * Denver, CO (AWS code help, Azure) (deployed code to AWS) 
 * NYC, NY (city volunteer)
 * Joinville, Brazil (merging their [own code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) into this effort)
+* Centennial, CO
+* Slingshot
 
 Partners interested in providing some coding support
 * Boston, MA (AWS code help)
