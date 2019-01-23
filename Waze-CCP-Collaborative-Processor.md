@@ -30,20 +30,21 @@ Governments who have taken this free code and deployed the Waze data processor t
 * Los Angeles, CA
 * Perú, Minister of Transportation
 * Centennial, CO
-* Slingshot (tech company)
-* InterDev (tech company)
+* [Slingshot](https://www.yslingshot.com/) (tech company)
+* [InterDev](https://www.interdev.com/) (tech company)
 * New Zealand, Transport Agency
 * Prague, Czech Republic
 
 ### 80+ Collaborators
 
-Partners contributing code ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
-* Louisville, KY (main organizer, led by Chief Data Officer)
-* Denver, CO (AWS code help, Azure) (deployed code to AWS) 
-* NYC, NY (city volunteer)
-* Joinville, Brazil (merging their [own code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) into this effort)
-* Centennial, CO
-* Slingshot
+Partners contributing code or funding ([see contribution credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits))
+* [Louisville, KY](https://projects.lsvll.io/projects/smart-mobility/) (main organizer, led by Chief Data Officer)
+* [Denver, CO](https://www.denvergov.org) (AWS code help, Azure) (deployed code to AWS) 
+* [NYC, NY](https://www.nyc.gov) (city volunteer)
+* [Joinville, Brazil](http://www.joinville.sc.gov.br/) (merging their [own code](https://github.com/GabrielBogo/Joinville-Smart-Mobility) into this effort)
+* [Centennial, CO](http://www.centennialco.gov/)
+* [Slingshot](https://www.yslingshot.com/)
+* [InterDev](https://www.interdev.com/)
 
 Partners interested in providing some coding support
 * Boston, MA (AWS code help)
@@ -60,7 +61,7 @@ Partners interested starting their Waze CCP agreement, then willing to help
 Partners explicitly expressing interest in deploying the final product, or the project in general
 * Anchorage, AK (forked and deployed by CfA brigade and collecting data)
 * Los Angeles, CA (forked and deployed and collecting data)
-* NYC, NY (city and Port Authority have agreement, want to help. MTA does not. Uses Azure.)
+* NYC, NY (city and Port Authority have agreement, want to help. Uses Azure.)
 * Kansas City, MO
 * Seattle, WA
 * South Bend, IN
@@ -138,8 +139,6 @@ Organizations that are helping to fund, manage, promote, and support the project
 ![Sponsors](https://raw.githubusercontent.com/LouisvilleMetro/WazeCCPProcessor/master/docs/images/sponsors.jpg)
 
 ### Platinum, Gold, Silver Sponsors
-
-_No paying government supporters yet..._
 
 If you are a government or private company who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
