@@ -34,7 +34,9 @@ This is the first project that is part of the [Open Government Coalition](https:
 
 ## News and Updates
 
-_January, 2018_ - **First City Contributor**. Centenial Colorado becomes the second city to contribute funds to the development efforts.
+_January, 2019_ - **Private Contributor**. [InterDev](https://www.interdev.com/) contributes funding to help finish v3.0 development at the silver level.
+
+_January, 2019_ - **City Contributor**. Centennial Colorado becomes the second city to contribute funds to the development efforts at the silver level.
 
 _December, 2018_ - **Release v3.0 Almost Done**. [Version 3.0](https://github.com/LouisvilleMetro/WazeCCPProcessor/releases) is nearing completion.  We need a bit more funding to finish the work and provide update scripts for current users.  
 
