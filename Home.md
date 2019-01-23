@@ -10,7 +10,8 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 ### Silver Sponsors ($1-4K)
 
-1. Centennial, CO
+1. [Centennial, CO](http://www.centennialco.gov/)
+1. [InterDev](https://www.interdev.com/)
 
 ### Gold Sponsor ($5-9K)
 
