@@ -6,7 +6,7 @@ Currently we have the end-to-end architecture complete, have the data being save
 
 Organizations that are helping to fund, manage, promote, and support the project.
 
-![Sponsors](https://i.imgur.com/yjT2Y8u.jpg)
+![Sponsors](https://raw.githubusercontent.com/LouisvilleMetro/WazeCCPProcessor/master/docs/images/sponsors.jpg)
 
 ### Silver Sponsors ($1-4K)
 
