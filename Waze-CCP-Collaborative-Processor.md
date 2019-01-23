@@ -135,7 +135,7 @@ This project has the potential to be useful for all 600+ [Waze Connected Citizen
 
 Organizations that are helping to fund, manage, promote, and support the project.
 
-![Sponsors](https://i.imgur.com/yjT2Y8u.jpg)
+![Sponsors](https://raw.githubusercontent.com/LouisvilleMetro/WazeCCPProcessor/master/docs/images/sponsors.jpg)
 
 ### Platinum, Gold, Silver Sponsors
 
