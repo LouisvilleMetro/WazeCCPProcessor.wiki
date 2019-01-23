@@ -25,6 +25,15 @@ _Website:_ http://www.centennialco.gov/
 
 Contributed at the Silver Sponsor level $2,500 to help finish the v3.0 release.  Also have helped with schema updates, JSON structure, feature requests, and issue reporting.
 
+The Interdepartmental team in Centennial is excited to be a part of an open and collaborative solution that any Waze CCP member can participate.
+
+Contributors in alphabetical order:
+
+- Mike Jones – Analytical Services Manager
+- Kelsey McAuliff – Innovation Team
+- Ian McCyntyre – Senior GIS Analyst
+- Melanie Morgan – Innovation Team
+
 ## InterDev
 
 _Website:_ https://www.interdev.com/
