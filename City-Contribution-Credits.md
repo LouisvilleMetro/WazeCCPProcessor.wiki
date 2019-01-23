@@ -19,7 +19,19 @@ Volunteered their time to complete all of [Phase 1](https://github.com/Louisvill
 
 * Jason Still - AWS Certified Cloud Consultant.  Code creation, Terraform, and architect.
 
-## Denver, CO
+## Centennial, CO
+
+_Website:_ http://www.centennialco.gov/
+
+Contributed at the Silver Sponsor level $2,500 to help finish the v3.0 release.  Also have helped with schema updates, JSON structure, feature requests, and issue reporting.
+
+## InterDev
+
+_Website:_ https://www.interdev.com/
+
+Contributed at the Silver Sponsor level $2,000 to help finish the v3.0 release.
+
+## InterDev
 
 _Code:_ https://github.com/CityofDenver/WazeCCPProcessorV1
 
@@ -61,3 +73,4 @@ Harry Davis is a NYC volunteer who helped create the database schema in Postgres
 _Code:_ https://github.com/GabrielBogo/Joinville-Smart-Mobility
 
 Gabriel Bogo is working to [merge his code](https://github.com/LouisvilleMetro/WazeCCPProcessor/pull/25) into this project and has helped extensively with the schema.
+
