@@ -31,7 +31,7 @@ _Website:_ https://www.interdev.com/
 
 Contributed at the Silver Sponsor level $2,000 to help finish the v3.0 release.
 
-## InterDev
+## Denver, CO
 
 _Code:_ https://github.com/CityofDenver/WazeCCPProcessorV1
 
