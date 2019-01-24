@@ -31,7 +31,7 @@ Contributors in alphabetical order:
 
 - Mike Jones – Analytical Services Manager
 - Kelsey McAuliff – Innovation Team
-- Ian McCyntyre – Senior GIS Analyst
+- Ian McIntyre – Senior GIS Analyst
 - Melanie Morgan – Innovation Team
 
 ## InterDev
@@ -39,6 +39,15 @@ Contributors in alphabetical order:
 _Website:_ https://www.interdev.com/
 
 Contributed at the Silver Sponsor level $2,000 to help finish the v3.0 release.
+
+InterDev provides IT and GIS services for many local governments across the Atlanta metropolitan area and the southeastern United States. InterDev is excited to support this open source platform and implement the cost effective solution with multiple municipal clients."
+
+Project Team:
+
+- Mike Edelson - Director of GIS
+- Langdon Sanders - Geospatial Solutions Architect, Lead
+- Chris Rice - Location Intelligence Lead
+- Nathan Holman, Geospatial Solutions Architect 
 
 ## Denver, CO
 
