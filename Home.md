@@ -23,6 +23,7 @@ Organizations that are helping to fund, manage, promote, and support the project
 
 If you are a government who wants to help out or needs help with implementation, see our optional [annual support tiers](https://i.imgur.com/wmwmKrZ.jpg) to get your logo here and help set the direction of the project.
 
+For details on these collaborations, see the [City Contribution Credits](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/City-Contribution-Credits) page.
 
 ## Collaboration
 
