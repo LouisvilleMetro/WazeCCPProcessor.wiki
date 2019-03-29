@@ -51,7 +51,7 @@ Project Team:
 
 ## Denver, CO
 
-_Code:_ https://github.com/CityofDenver/WazeCCPProcessorV1
+_Code:_ https://github.com/DenverConnectedVehicle/WazeCCPProcessorV1
 
 **City and County of Denver Smart City Team** (Waze)
 
