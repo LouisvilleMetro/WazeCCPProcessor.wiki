@@ -1,6 +1,6 @@
 # Participating Partners
 
-[See home page for overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
+[See home page for Waze WARP overview.](https://github.com/LouisvilleMetro/WazeCCPProcessor/wiki/)
 
 There are many cities, counties, states, and countries that have deployed the solution, helped contribute code, or are interested in using the project.  
 
