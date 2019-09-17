@@ -34,6 +34,7 @@ Governments who have taken this free code and deployed the Waze data processor t
 * [InterDev](https://www.interdev.com/) (tech company)
 * New Zealand, Transport Agency
 * Prague, Czech Republic
+* Virginia Beach, VA
 
 ### 80+ Collaborators
 
